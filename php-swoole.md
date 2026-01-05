@@ -1,3 +1,10 @@
+### 已经存在的镜像
+
+* shine09/php-swoole:8.4.12-swoole6.1.6-alphine3.22
+* shine09/php-swoole:8.4-swoole6.1-alphine3.22
+* registry.us-east-1.aliyuncs.com/shine09/php-swoole:8.4.12-swoole6.1.6-alphine3.22
+* registry.us-east-1.aliyuncs.com/shine09/php-swoole:8.4-swoole6.1-alphine3.22
+
 ### 构建命令
 
 ```shell
